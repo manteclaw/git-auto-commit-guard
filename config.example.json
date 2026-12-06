@@ -1,0 +1,6 @@
+{
+  "repo": ".",
+  "skip": ["*.tmp", "secrets/"],
+  "watch_dirs": ["logs", ".state"],
+  "push": false
+}
